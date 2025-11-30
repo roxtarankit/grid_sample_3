@@ -1,0 +1,92 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+html,body{
+    height: 100%;
+    width: 100%;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: large;
+    font-weight: bolder;
+}
+
+main
+{
+    height: 100%;
+    width: 100%;
+    background-color: black;
+
+    gap: 10px;
+    padding: 10px;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: 1fr 1fr 1fr;
+
+    grid-template-areas: "left-top top-center top-right"
+                        "left-top centre bottom-right"
+                        "left-bottom left-bottom bottom-right"
+    ;
+}
+
+#left-top
+{
+background-color: green;
+display: flex;
+justify-content: center;
+align-items: center;
+border-radius: 10px;
+grid-area: left-top;
+}
+
+#top-center
+{
+background-color: paleturquoise;
+display: flex;
+justify-content: center;
+align-items: center;
+border-radius: 10px;
+grid-area: top-center;
+
+}
+
+#top-right
+{
+background-color: rgb(156, 109, 245);
+display: flex;
+justify-content: center;
+align-items: center;
+border-radius: 10px;
+grid-area: top-right;
+}
+
+#centre
+{
+background-color: red;
+display: flex;
+justify-content: center;
+align-items: center;
+border-radius: 10px;
+grid-area: centre;
+}
+
+#left-bottom
+{
+background-color: burlywood;
+display: flex;
+justify-content: center;
+align-items: center;
+border-radius: 10px;
+grid-area: left-bottom;
+}
+
+#bottom-right
+{
+background-color: turquoise;
+display: flex;
+justify-content: center;
+align-items: center;
+border-radius: 10px;
+grid-area: bottom-right;
+}
