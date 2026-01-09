@@ -32,7 +32,7 @@ main
 
 #left-top
 {
-background-color: green;
+background-color: rgb(10, 181, 10);
 display: flex;
 justify-content: center;
 align-items: center;
@@ -53,7 +53,7 @@ grid-area: top-center;
 
 #top-right
 {
-background-color: rgb(156, 109, 245);
+background-color: rgb(189, 154, 255);
 display: flex;
 justify-content: center;
 align-items: center;
@@ -63,7 +63,7 @@ grid-area: top-right;
 
 #centre
 {
-background-color: red;
+background-color: rgb(228, 54, 54);
 display: flex;
 justify-content: center;
 align-items: center;
